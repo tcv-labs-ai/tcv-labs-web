@@ -33,6 +33,10 @@ body {
   display: grid;
   justify-items: center;
   width: min(30rem, 64vw);
+  text-align: center;
+}
+.logo-frame {
+  width: 100%;
   aspect-ratio: 1536 / 600;
   overflow: hidden;
 }
@@ -40,7 +44,6 @@ body {
 .experiments { width: min(52rem, 100%); min-width: 0; }
 h1 {
   margin: 0;
-  max-width: 22ch;
   font-size: clamp(1.75rem, 3vw, 2.5rem);
   line-height: 1.15;
   font-weight: 500;
@@ -53,7 +56,11 @@ h1 {
   font-size: 1rem;
   line-height: 1.6;
 }
-.link-note { margin: 1.25rem 0 0; color: var(--muted); font-size: 0.8125rem; line-height: 1.5; }
+.parent-attribution { margin: 0.25rem 0 0; color: var(--muted); line-height: 1.5; }
+.brand .parent-attribution { font-size: 0.875rem; }
+.parent-attribution a { color: inherit; text-underline-offset: 0.2em; }
+.parent-attribution a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.tab-hint { display: block; color: var(--muted); font-size: 0.8125rem; font-weight: 400; }
 .product-list { margin-top: 1.5rem; border-top: 1px solid var(--divider); }
 .product-row {
   display: grid;
