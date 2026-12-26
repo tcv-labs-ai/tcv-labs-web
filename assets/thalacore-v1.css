@@ -1,0 +1,80 @@
+/*
+ * TCV Labs public website · Thalacore Brand System v1.0 · 2026-12-25 21:45 EST
+ * The public website adopts the approved foundations and dark surface roles.
+ * Source of truth is Thalacore's brand/system-v1/tokens.json (6c06c09).
+ * Public typography and icon refinements follow site/styles.css (SITE-009, 954afc9).
+ * The 46ch measure supersedes the original 40ch support measure on the web.
+ * This local CSS snapshot has no runtime dependency on another website.
+ * Update from a reviewed revision and verify the mapping before replacing it.
+ */
+:root {
+  --abyss: #071421;
+  --deep-ocean: #102C46;
+  --cobalt: #2864A5;
+  --glacier: #62B5EF;
+  --glacier-hover: #9AD5FF;
+  --mist: #E9EFF5;
+  --slate-blue: #A6B9CC;
+  --ocean-border: #25425D;
+  --paper: #F7FBFC;
+  --paper-ink: #103747;
+  --paper-muted: #3C5F6B;
+  --paper-divider: #CFDEE9;
+  --deep-cobalt: #174677;
+
+  --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --body-size: 1rem;
+  --body-line: 1.65;
+  --nav-size: 0.875rem;
+  --display-size: clamp(2.5rem, 5.7vw, 5.125rem);
+  --display-narrow: clamp(2.125rem, 10.4vw, 2.5rem);
+  --display-line: 1.04;
+  --section-size: clamp(2rem, 4.1vw, 3.25rem);
+  --section-line: 1.12;
+  --heading-weight: 400;
+  --heading-style: normal;
+  --heading-tracking: -0.037em;
+  --hero-accent: var(--glacier);
+  --content-max: 80rem;
+  --gutter: clamp(1.125rem, 5vw, 4rem);
+  --section-space: clamp(3.5rem, 7vw, 6rem);
+  --reading-max: 62ch;
+  --focus-width: 2px;
+  --focus-offset: 4px;
+  --target: 44px;
+
+  /* SITE-009 web refinements */
+  --hero-measure: 46ch;
+  --hero-line: 1.55;
+  --label-size: .8125rem;
+  --label-tracking: .09em;
+  --item-size: 1.125rem;
+  --item-line: 1.25;
+  --item-weight: 600;
+  --summary-line: 1.5;
+  --icon-size: .9375rem;
+  --icon-stroke: 1.6;
+  --icon-gap: .375rem;
+}
+
+:root, [data-surface="abyss"] {
+  --surface: var(--abyss);
+  --text: var(--mist);
+  --secondary: var(--slate-blue);
+  --link: var(--glacier);
+  --link-hover: var(--glacier-hover);
+  --focus: var(--glacier);
+  --divider: var(--ocean-border);
+  --lockup: var(--mist);
+}
+
+[data-surface="labs"] {
+  --surface: var(--deep-ocean);
+  --text: var(--mist);
+  --secondary: var(--slate-blue);
+  --link: var(--glacier);
+  --link-hover: var(--glacier-hover);
+  --focus: var(--glacier);
+  --divider: var(--ocean-border);
+}
