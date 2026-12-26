@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; connect-src https://contact.thalacore.com; form-action 'none'; base-uri 'none'">
+  <link rel="canonical" href="https://www.tcvlabs.com/contact/">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071421">
+  <title>Contact TCV Labs</title>
+  <link rel="icon" href="/assets/favicon-32.png">
+  <link rel="stylesheet" href="/assets/thalacore-v1.css">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/navigation.css">
+  <link rel="stylesheet" href="./contact.css">
+  <script src="./contact.js" defer></script>
+</head>
+<body class="contact-page labs" id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast wrap">
+      <a class="brand" href="/" aria-label="TCV Labs home">
+        <span class="logo-frame"><img class="logo" src="/assets/tcv-labs-logo.png" alt="" width="1536" height="1024"></span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="/#practice" class="jump">TIP in practice</a>
+        <a href="/#lab" class="jump">From the lab</a>
+        <a class="contact-link" aria-current="page" href="/contact/">Contact</a>
+        <a href="https://thalacore.com/" class="parent">Thalacore Technologies <svg class="external" aria-hidden="true" viewBox="0 0 20 20" focusable="false"><path d="M11 3h6v6M17 3l-8.5 8.5M7 4H3.5A.5.5 0 0 0 3 4.5v12a.5.5 0 0 0 .5.5h12a.5.5 0 0 0 .5-.5V13"/></svg></a>
+      </nav>
+    </header>
+  <main id="main" class="contact-layout">
+    <div class="invitation opening">
+      <h1>Contact <em>TCV Labs</em></h1>
+      <p class="context">Ask about the Thalacore Intelligence Platform (TIP), suggest a research collaboration or share feedback on an experiment.</p>
+      <img class="sketch" src="/assets/platform.svg" alt="" width="548" height="382">
+      <div class="alternate">
+        <p>For partnerships and media inquiries</p>
+        <a class="other-site" href="https://thalacore.com/contact/"><span class="long-link">Contact Thalacore</span><span class="short-link">Press and partnerships at Thalacore</span><svg class="external" aria-hidden="true" viewBox="0 0 20 20" focusable="false"><path d="M11 3h6v6M17 3l-8.5 8.5M7 4H3.5A.5.5 0 0 0 3 4.5v12a.5.5 0 0 0 .5.5h12a.5.5 0 0 0 .5-.5V13"/></svg></a>
+      </div>
+    </div>
+    <div data-surface="labs" class="station">
+      <form id="contact-form" method="post" autocomplete="off" aria-label="Contact TCV Labs" aria-describedby="privacy" data-site="labs">
+        <label class="sr-only" aria-hidden="true">Leave blank<input id="website" type="text" tabindex="-1" autocomplete="off"></label>
+        <div class="fields">
+          <div class="control">
+            <label for="contact-name">Name</label>
+            <input id="contact-name" type="text" maxlength="100" required aria-describedby="name-error">
+            <p class="error" id="name-error" hidden></p>
+          </div>
+          <div class="control">
+            <label for="contact-email">Email address</label>
+            <input id="contact-email" type="email" inputmode="email" maxlength="254" required autocapitalize="none" spellcheck="false" aria-describedby="email-error">
+            <p class="error" id="email-error" hidden></p>
+          </div>
+          <div class="control full">
+            <label for="organization">Organization <span>(optional)</span></label>
+            <input id="organization" type="text" maxlength="150">
+          </div>
+          <div class="control full">
+            <label for="interest">Area of interest</label>
+            <div class="choice">
+              <select id="interest" required aria-describedby="interest-error">
+                <option value="" selected>Choose a topic</option>
+                <option>TIP</option>
+                <option>Digital Trust research</option>
+                <option>Research collaboration</option>
+                <option>The Crypto Vortex</option>
+                <option>Continuum</option>
+                <option>MoneyClock</option>
+                <option>Something else</option>
+              </select>
+              <svg aria-hidden="true" viewBox="0 0 20 20"><path d="m5 8 5 5 5-5"/></svg>
+            </div>
+            <p class="error" id="interest-error" hidden></p>
+          </div>
+          <div class="control full">
+            <div class="message-label">
+              <label for="message">Message</label>
+              <span id="count" aria-hidden="true">0 / 2,000</span>
+            </div>
+            <textarea id="message" rows="4" required maxlength="2000" aria-describedby="message-error" placeholder="What would you like to ask or share?"></textarea>
+            <p class="error" id="message-error" hidden></p>
+          </div>
+        </div>
+        <p id="privacy" class="privacy"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="8.5" width="12" height="9" rx="1.6"/><path d="M6.5 8V6a3.5 3.5 0 0 1 7 0v2M10 12v2"/></svg><span>We use Cloudflare to check for spam and Zoho Forms to store your inquiry so we can respond.</span></p>
+        <div id="challenge"></div>
+        <div class="send-row">
+          <button class="primary-action" type="submit" disabled>Send message</button>
+        </div>
+        <p id="form-status" class="error" tabindex="-1" role="alert"></p>
+        <noscript>Enable JavaScript to send your message.</noscript>
+      </form>
+      <section class="confirmation" aria-labelledby="thank-you" hidden>
+        <svg class="receipt" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+          <circle cx="20" cy="20" r="18"></circle>
+          <path d="m11.5 20.5 5.5 5.5 11.5-12" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <h2 id="thank-you" tabindex="-1">Thanks for getting in touch.</h2>
+        <p>We’ve received your message and look forward to hearing more about your ideas.</p>
+        <a class="return" href="/#lab">Explore the lab</a>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap">
+      <span>© <span id="year">2026</span> TCV Labs</span>
+      <span>A division of <a href="https://thalacore.com/">Thalacore Technologies</a></span>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,21 @@
+/* Add a contact destination while keeping the established mastheads. */
+nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--glacier); text-underline-offset: .45em; }
+.site-header { column-gap: 1rem; }
+@media (max-width: 45rem) {
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-block: .75rem .45rem;
+    gap: .25rem;
+    width: min(80rem, calc(100% - var(--gutter) * 2));
+  }
+  .site-header nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0 .75rem;
+  }
+  .mast .jump { display: none; }
+}
+@media (max-width: 26rem) {
+  .site-header .nav-labs, .mast .parent { display: none; }
+}
