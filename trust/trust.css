@@ -1,0 +1,45 @@
+/* The host site supplies all brand, type and surface tokens. */
+.trust-page .skip-link { color: var(--paper-ink); }
+.trust-page main { overflow-wrap: anywhere; }
+.trust-page .wrap { container: trust / inline-size; }
+.trust-intro, .pledge, .application {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .94fr);
+  column-gap: clamp(2rem, 7vw, 6rem);
+  align-items: center;
+}
+.trust-intro { padding-block: clamp(2.25rem, 4.5vw, 4rem); }
+.trust-intro h1 { margin: 0; font-size: clamp(2.125rem, 5.95cqi, 4.625rem); line-height: 1.06; text-wrap: balance; }
+.trust-intro h1 em { font-style: normal; color: var(--glacier); }
+.trust-intro p { max-width: 42ch; font-size: clamp(1.0625rem, 1.65cqi, 1.3125rem); line-height: 1.5; color: var(--secondary); text-wrap: pretty; }
+.pledges { padding-block: clamp(.75rem, 1.9vw, 1.75rem); }
+.pledge { padding-block: clamp(1.25rem, 2vw, 1.875rem); }
+.pledge + .pledge { border-block-start: 1px solid var(--divider); }
+.pledge h2 { display: flex; align-items: center; gap: clamp(1rem, 2cqi, 1.625rem); font-size: clamp(1.5rem, 2.58cqi, 2rem); line-height: 1.18; letter-spacing: -.025em; text-wrap: balance; }
+.pledge svg { width: 2rem; height: 2rem; flex: none; fill: none; stroke: var(--link); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.pledge p, .application p { max-width: 60ch; line-height: 1.6; color: var(--secondary); text-wrap: pretty; }
+.trust-example { color: var(--mist); background: var(--deep-ocean); --secondary: var(--slate-blue); --link: var(--glacier); --link-hover: var(--glacier-hover); --focus: var(--glacier); }
+.application { padding-block: clamp(2.25rem, 3.5vw, 3.25rem); align-items: start; }
+.application h2 { font-size: clamp(1.875rem, 3.5cqi, 2.75rem); text-wrap: balance; }
+.application a { display: inline-flex; align-items: center; min-height: 44px; font-size: .9375rem; font-weight: 600; margin-top: .5rem; }
+.trust-page.labs .pledges { border-top: 1px solid var(--divider); }
+@container trust (width < 54rem) {
+  .trust-intro, .pledge, .application { grid-template-columns: minmax(0, 1fr); }
+  .trust-intro { row-gap: 1.125rem; }
+  .trust-intro h1 { font-size: clamp(2.125rem, 10cqi, 3.875rem); }
+  .trust-intro p { max-width: 49ch; }
+  .pledge { row-gap: .625rem; }
+  .pledge h2 { gap: .875rem; font-size: clamp(1.4375rem, 5.6cqi, 1.875rem); }
+  .pledge svg { width: 1.625rem; height: 1.625rem; }
+  .pledge p { padding-inline-start: 2.5rem; max-width: 65ch; }
+  .application { row-gap: 1rem; }
+}
+@container trust (width < 27rem) {
+  .pledge p { padding-inline-start: 0; }
+  .pledge h2 { text-wrap: pretty; }
+}
+@container trust (width < 17rem) {
+  .trust-intro h1 { font-size: 1.825rem; }
+  .pledge h2 { display: block; }
+  .pledge svg { margin-bottom: .6rem; }
+}
